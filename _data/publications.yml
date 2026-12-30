@@ -21,7 +21,6 @@ main:
     pdf: ./files/papers/p-rank-strata.pdf
 
   - title: Computations Directly on the Cuspidal Cohomology of Congruence Subgroups of SL(3,&nbsp;Z)
-    arxiv: https://arxiv.org/abs/2410.02734
     code: https://github.com/zporat/cuspidal-cohomology
     pdf: ./files/papers/Gamma0-C.pdf
     journal: Mathematics of Computation
@@ -29,6 +28,7 @@ main:
     number: 364
     year: 2027
     doi: https://pubs.ams.org/MCOM/2027-96-364/S0025-5718-2025-04155-3
+    mr: https://mathscinet.ams.org/mathscinet/article?mr=5171826
     pages: 1019-1030
 
   - title: Family Sizes for Complete Multipartite Graphs
